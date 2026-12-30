@@ -1,21 +1,19 @@
-import Link from "next/link";
+import type { Metadata } from "next";
 
-export default function IntensiveHomePage() {
+export const metadata: Metadata = {
+  title: "page-aubciUHP",
+};
+
+export default function PageAubciUHP() {
   return (
     <main>
-      <h1>Intensive</h1>
       <p>
-        Mount this app at <code>/intensive</code>. These routes are then served
-        under that folder.
+        <a href="/intensive">Intensive</a>
       </p>
-      <ul>
-        <li>
-          <Link href="/page-aubciUHP">/intensive/page-aubciUHP</Link>
-        </li>
-        <li>
-          <Link href="/PAGE-1636649540">/intensive/PAGE-1636649540</Link>
-        </li>
-      </ul>
+      <h1>page-aubciUHP</h1>
+      <p>
+        Mount this environment at <code>/intensive/page-aubciUHP</code>.
+      </p>
     </main>
   );
 }
