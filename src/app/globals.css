@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f6f3ee;
+  color: #1c1917;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+
+p,
+li {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: #9a3412;
+}
+
+code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.95em;
+}
